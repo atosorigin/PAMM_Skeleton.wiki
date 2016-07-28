@@ -1,4 +1,4 @@
-# PAMM Skeleton wiki!
+# PAMM Skeleton
 
 Welcome to the PAMM Skeleton wiki. This will form the basis of the User Guide - any information relating to the Skeleton which isn't core to it's feature set, installation, deployment etc will be contained here, as opposed to the README.md in the root of the project.
 
