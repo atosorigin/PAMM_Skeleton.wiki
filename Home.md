@@ -6,6 +6,6 @@ This is designed to be built up over time, welcoming contributions from all.
 
 ## Contents
 
-1. Customising the PAMM Skeleton
+1. [Customising the PAMM Skeleton](https://github.com/atosorigin/PAMM_Skeleton/wiki/PAMM-Skeleton-Customisation)
 2. Removing Authentication
 
