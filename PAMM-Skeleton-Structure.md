@@ -1,0 +1,1 @@
+TODO - Structure of the application (front-end, back-end desperation etc)
