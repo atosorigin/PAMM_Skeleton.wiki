@@ -1,0 +1,10 @@
+# PAMM Skeleton wiki!
+
+Welcome to the PAMM Skeleton wiki. This will form the basis of the User Guide - any information relating to the Skeleton which isn't core to it's feature set, installation, deployment etc will be contained here, as opposed to the README.md in the root of the project.
+
+This is designed to be built up over time, welcoming contributions from all.
+
+## Contents
+
+1. Customising the PAMM Skeleton
+2. Removing Authentication
