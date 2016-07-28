@@ -6,6 +6,7 @@ This is designed to be built up over time, welcoming contributions from all.
 
 ## Contents
 
-1. [Customising the PAMM Skeleton](https://github.com/atosorigin/PAMM_Skeleton/wiki/PAMM-Skeleton-Customisation)
-2. [Authentication](https://github.com/atosorigin/PAMM_Skeleton/wiki/PAMM-Skeleton-Authentication)
+1. [Structure](https://github.com/atosorigin/PAMM_Skeleton/wiki/PAMM-Skeleton-Structure)
+2. [Customising the PAMM Skeleton](https://github.com/atosorigin/PAMM_Skeleton/wiki/PAMM-Skeleton-Customisation)
+3. [Authentication](https://github.com/atosorigin/PAMM_Skeleton/wiki/PAMM-Skeleton-Authentication)
 
