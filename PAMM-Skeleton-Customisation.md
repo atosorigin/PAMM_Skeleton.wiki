@@ -1,1 +1,2 @@
-TODO
+Once you've taken a copy of the relevant PAMM Skeleton release, you'll probably want to customise it so that your application isn't called "PAMM Skeleton" :) The below steps assume you've already got a working version of the PAMM Skeleton and want to rename it to be a new application, called "My New Application"...
+
