@@ -1,7 +1,5 @@
 Once you've taken a copy of the relevant PAMM Skeleton release, you'll probably want to customise it so that your application isn't called "PAMM Skeleton" :) The below steps assume you've already got a working version of the PAMM Skeleton.
 
-# v0.1
-
 ## built.sbt
 * Change the "name" at the top of the build script
 
