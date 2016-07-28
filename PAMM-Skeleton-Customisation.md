@@ -19,6 +19,10 @@ Once you've taken a copy of the relevant PAMM Skeleton release, you'll probably 
 angular.module('pammSkeleton.controllers', []);`
 
 ## app > views > index.html.scala
+* Update the HTML title
+
+`<title>PAMM Skeleton</title>`
+
 * Update the reference to the angular app, replacing "pammSkeleton"
 
 `<body ng-app="pammSkeleton">`
