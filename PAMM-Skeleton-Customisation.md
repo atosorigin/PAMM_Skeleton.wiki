@@ -53,8 +53,10 @@ _(v0.2 only)_
 
 `<a class="navbar-brand" ui-sref="app.home">PAMM Skeleton</a>`
 
-## Mongo
-The default mongoDB database is called "pamm_skeleton" - you'll want to change this also in the Controller and Service classes of the app.
+## app > utils > Constants
+* Change the default database name
+
+`val databaseName = "pamm_skeleton"`
 
 ## README.MD
 Delete the contents of the README and replace with your own project README
