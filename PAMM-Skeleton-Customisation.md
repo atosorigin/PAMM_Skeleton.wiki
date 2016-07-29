@@ -54,6 +54,7 @@ _(v0.2 only)_
 `<a class="navbar-brand" ui-sref="app.home">PAMM Skeleton</a>`
 
 ## app > utils > Constants
+_(v0.2 only)_
 * Change the default database name
 
 `val databaseName = "pamm_skeleton"`
